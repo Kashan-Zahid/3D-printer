@@ -8,7 +8,6 @@ The printer's mechanical design files and STEP models are available in the CAD d
 
 - [CAD Files](CAD/)
 - [STEP Models](CAD/)
-- [Complete 3D Assembly](CAD/Assembly/)
 - [Onshape CAD Assembly](https://cad.onshape.com/documents/2d0e4dd7efefab41d7d394a0/w/f666a1eea6e5720e04d2b79e/e/c688e925c2a8141e49cc0002?renderMode=0&uiState=6b190f10d3e727ceb1ee6bc9)
 
 ### CAD Assembly
