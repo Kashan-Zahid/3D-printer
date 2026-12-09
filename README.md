@@ -13,7 +13,12 @@ The printer's mechanical design files and STEP models are available in the CAD d
 
 ### CAD Assembly
 
-![Complete Printer Assembly](Images/full-assembly.png)
+<img width="1447" height="814" alt="Screenshot From 2026-12-09 12-59-47" src="https://github.com/user-attachments/assets/7f142d11-801c-4ac9-af8b-8b5846c538ce" />
+
+<img width="1447" height="814" alt="Screenshot From 2026-12-09 13-00-04" src="https://github.com/user-attachments/assets/61e58e7a-591e-430b-80d6-0b536e713861" />
+
+<img width="1447" height="814" alt="Screenshot From 2026-12-09 13-00-12" src="https://github.com/user-attachments/assets/d4556d68-ae65-4a66-b0be-c2412a9d6f11" />
+
 
 
 ## Wiring Diagrams
@@ -21,7 +26,7 @@ The printer's mechanical design files and STEP models are available in the CAD d
 The wiring directory contains electrical connection diagrams and supporting documentation.
 
 - [Wiring Directory](wiring/)
-- [Main Wiring Diagram](wiring/main-wiring-diagram.png)
+- [Main Wiring Diagram](wiring/wiring.png)
 
 ![Wiring Diagram](Images/wiring-diagram.png)
 
@@ -33,13 +38,10 @@ Marlin firmware source files:
 
 Firmware configuration must be adapted to the actual controller, motors, drivers, endstops, thermistors and heaters.
 
-## Assembly and Documentation
+## How Assemble
 
-- [Assembly Documentation](Documentation/Assembly/)
-- [Electronics Documentation](Documentation/Electronics/)
-- [Calibration Documentation](Documentation/Calibration/)
-- [Build Guide](Documentation/Build_Guide/)
-
+make a frame according to the cad file fited all the coresponding components in it screw them up and next thing is wirring the make wiring according to datasheet as well as [Wiring](Wiring/wiring.png)
+after that connect the powersupply to the board as well upload the firmware and adjust the level of the bed and start printing 
 ## Bill of Materials
 
 The complete component list, quantities, specifications and purchase information are provided below.
