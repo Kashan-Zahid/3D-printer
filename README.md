@@ -4,6 +4,12 @@
 
 A DIY 3D printer project. This repository contains the CAD models, mechanical components, bill of materials, wiring documentation and Marlin firmware.
 
+## why i built this 
+
+## Why I Built This
+
+I wanted to build my own DIY 3D printer to learn how 3D printers work, from mechanical design and CAD modelling to electronics and firmware. This project is also an opportunity to develop my practical engineering and manufacturing skills.
+
 ## CAD Design
 
 The printer's mechanical design files and STEP models are available in the CAD directory.
